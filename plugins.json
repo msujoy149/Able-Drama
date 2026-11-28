@@ -1,0 +1,21 @@
+[
+    {
+        "fileHash": "sha256-dbc444dac7675053f1c32d089ffaae09584fc813137ce54f2662386bf9fe1dfc",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/msujoy149/Able-Drama",
+        "fileSize": 7068,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Able Drama"
+        ],
+        "tvTypes": [
+            "Movie"
+        ],
+        "version": 1,
+        "internalName": "AbleDramaOpenMovies",
+        "description": "Openly licensed films with clear source attribution.",
+        "url": "https://raw.githubusercontent.com/msujoy149/Able-Drama/builds/AbleDramaOpenMovies.cs3",
+        "name": "AbleDramaOpenMovies"
+    }
+]

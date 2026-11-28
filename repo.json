@@ -1,0 +1,8 @@
+{
+  "name": "Able Drama",
+  "description": "Able Drama CloudStream Extension Repository",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/msujoy149/Able-Drama/builds/plugins.json"
+  ]
+}
